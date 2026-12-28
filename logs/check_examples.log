@@ -1,0 +1,24 @@
+1. smallest area found for vertices in three different discs: 23549.1
+2. (4) holds; quotient in (5) between 1.000 and 4.934
+3. cyclic 3-gon     member; rho^2/H = 0.2002 0.02000 0.002000
+3. cyclic 4-gon     member; rho^2/H = 0.1997 0.02000 0.002000
+3. cyclic 5-gon     member; rho^2/H = 0.1996 0.02000 0.002000
+3. cyclic 8-gon     member; rho^2/H = 0.1995 0.02000 0.002000
+3. right kite       member; rho^2/H = 0.3960 0.04000 0.004000
+3. right trapezoid  member; rho^2/H = 0.3636 0.03960 0.003996
+3. angle 1 rad      member; rho^2/H = 0.2662 0.02807 0.002823
+3. isosceles        member; rho^2/H = 0.2002 0.02000 0.002000
+3. double angle     member; rho^2/H = 0.2621 0.02662 0.002666
+3. controls: 7 tuples outside the families are rejected
+3. ratio 1.01 of two sides: smallest alpha/beta^2 on the grid 0.0156, bound q/3 = 0.0033
+3. ratio 1.10 of two sides: smallest alpha/beta^2 on the grid 0.1698, bound q/3 = 0.0333
+3. ratio 2.00 of two sides: smallest alpha/beta^2 on the grid 0.2909, bound q/3 = 0.1667
+3. ratio 10.00 of two sides: smallest alpha/beta^2 on the grid 0.0433, bound q/3 = 0.0333
+3. tan(beta) = tan(alpha)^0.40: alpha/beta^2 = 0.405 0.159 0.063 0.025
+3. tan(beta) = tan(alpha)^0.50: alpha/beta^2 = 1.007 1.000 1.000 1.000
+3. tan(beta) = tan(alpha)^0.75: alpha/beta^2 = 10.006 100.000 1000.000 10000.000
+4. cyclic 5-gon  largest displacement and |Jacobian - 1| at r = 10, 100, 1000: 2.0e-01 8.9e-05  2.0e-02 8.9e-09  2.0e-03 1.0e-12
+4. right kite    largest displacement and |Jacobian - 1| at r = 10, 100, 1000: 2.0e-01 1.0e-04  2.0e-02 1.0e-08  2.0e-03 1.5e-12
+4. angle 1 rad   largest displacement and |Jacobian - 1| at r = 10, 100, 1000: 2.4e-01 5.6e-04  2.4e-02 5.6e-08  2.4e-03 5.4e-12
+5. right triangles with legs m, 2/m: area 1, rho = 2/m
+check_examples: ok
