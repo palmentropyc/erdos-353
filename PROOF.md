@@ -34,7 +34,7 @@ For (i) with `k = 4` and sets of infinite measure this is Theorem 1 of arXiv:241
 
 For `k >= 4` and sets of infinite measure, (b) of Theorem 1 is sufficient, but not necessary: isosceles trapezoids do not satisfy it (Section 4), and Theorem 2 of arXiv:2501.01914 finds them in every set of infinite measure. For parallelograms the answer is negative (stated by Erdős without proof; a counterexample is in arXiv:2309.09973, Section 1.3 and Theorem 7).
 
-**Remark 5.** Some regularity of `T` is necessary. Let `T` be the family of the right triangles with ratio of the legs `m^2/2`, `m = 1, 2, 3, ...`. The members of area 1 have the legs `m` and `2/m`, so (b) of Theorem 1 holds. But (a) fails, see Section 3. The proof uses only two properties of semialgebraic sets, definable choice and the monotonicity theorem; so Theorems 1 and 2 hold for families that are definable in any o-minimal expansion of the real field.
+**Remark 5.** Some regularity of `T` is necessary. Let `T` be the family of the right triangles with ratio of the legs `m^2/2`, `m = 1, 2, 3, ...`. The members of area 1 have the legs `m` and `2/m`, so (b) of Theorem 1 holds. But (a) fails, see Section 3. An observation, which we do not state as a theorem because we have not written out the details: the proof seems to use only two properties of semialgebraic sets, definable choice and the monotonicity theorem, so Theorems 1 and 2 should also hold for families that are definable in an o-minimal expansion of the real field.
 
 ## 2. Condition (b) implies (a) in Theorem 1
 
